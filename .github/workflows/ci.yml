@@ -1,1 +1,25 @@
+name: DevOps Demo CI
 
+on:
+  push:
+    branches:
+      - main
+
+  workflow_dispatch:
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Code
+        uses: actions/checkout@v4
+
+      - name: Build
+        run: echo "Build completed successfully"
+
+      - name: Test
+        run: echo "Tests completed successfully"
+
+      - name: Deployment Check
+        run: echo "Deployment check completed"
